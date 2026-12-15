@@ -12,9 +12,16 @@ Police_Male_03 и анимации idle_neutral_01, idle_look_around_01, cell_ph
 (https://creativecommons.org/publicdomain/zero/1.0/). Название на сайте и автор:
   garden_gnome (Bhargav Kubal), fire_hydrant (Gonçalo Felício), metal_trash_can (GurJas Studios),
   sofa_02 (Kirill Sannikov), wooden_bookshelf_worn (Ulan Cabanilla), Television_01 (Gabriel Radić),
-  side_table_01 (James Ray Cock), planter_pot_clay (Amal Kumar);
-  листва и кора для деревьев и кустов — из island_tree_01 и jacaranda_tree (Rob Tuytel, Rico Cilliers).
-Машины, деревья, фонарь, почтовый ящик, фламинго, мангал, аквариум, пианино и забор построены кодом проекта.
+  side_table_01 (James Ray Cock), planter_pot_clay (Amal Kumar),
+  plastic_monobloc_chair_01 и garden_hose_wall_mounted_01 (Kuutti Siitonen),
+  exterior_aircon_unit (Monsta3D), trashbag (Benny Weimer);
+  деревья — jacaranda_tree (Rico Cilliers, Rob Tuytel) и tree_small_02 (Rico Cilliers), сетки упрощены;
+  листва кустов и цветов — из island_tree_01 (Rob Tuytel, Rico Cilliers).
+Машины, фонарь, столбы, знаки, почтовый ящик, фламинго, мангал, велосипед, флаг, аквариум, пианино и забор
+построены кодом проекта.
+
+Небо: панорамы Poly Haven moonless_golf и kiara_1_dawn (Greg Zaal), CC0 1.0.
+  Изменено: уменьшены, убраны луна и предметы у горизонта, затемнена земля.
 
 Текстуры земли, стен и тканей: Poly Haven, CC0 1.0:
   asphalt_02 (Rob Tuytel), asphalt_04 (Jenelle van Heerden, Sergej Majboroda), sparse_grass (Amal Kumar),
