@@ -1,0 +1,99 @@
+WRONG HOUSE / «НЕ ТОТ ДОМ» — прототип
+Некоммерческий проект. Сторонние материалы и их лицензии:
+
+Люди (модели, текстуры, анимации): Microsoft Rocketbox Avatar Library,
+аватары Male_Adult_03, Male_Adult_05, Male_Adult_08, Male_Adult_14, Female_Adult_01, Female_Adult_08,
+Police_Male_03 и анимации idle_neutral_01, idle_look_around_01, cell_phone_talk_01, walk_neutral_01
+  https://github.com/microsoft/Microsoft-Rocketbox
+  Лицензия MIT (текст ниже). Изменено: текстуры уменьшены, убраны карточки ресниц и волос,
+  анимации обрезаны; портреты в домах — снимки этих же моделей.
+
+Модели: Poly Haven (https://polyhaven.com), лицензия CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/). Название на сайте и автор:
+  garden_gnome (Bhargav Kubal), fire_hydrant (Gonçalo Felício), metal_trash_can (GurJas Studios),
+  sofa_02 (Kirill Sannikov), wooden_bookshelf_worn (Ulan Cabanilla), Television_01 (Gabriel Radić),
+  side_table_01 (James Ray Cock), planter_pot_clay (Amal Kumar);
+  листва и кора для деревьев и кустов — из island_tree_01 и jacaranda_tree (Rob Tuytel, Rico Cilliers).
+Машины, деревья, фонарь, почтовый ящик, фламинго, мангал, аквариум, пианино и забор построены кодом проекта.
+
+Текстуры земли, стен и тканей: Poly Haven, CC0 1.0:
+  asphalt_02 (Rob Tuytel), asphalt_04 (Jenelle van Heerden, Sergej Majboroda), sparse_grass (Amal Kumar),
+  leafy_grass (Charlotte Baglioni), exterior_wall_cladding_03 (Charlotte Baglioni), grey_roof_01 (Rob Tuytel),
+  red_brick_03 (Rob Tuytel), wooden_garage_door (Dimitrios Savva), bark_brown_02 (Rob Tuytel),
+  poly_wool_herringbone (colormass, Rico Cilliers), wood_floor (Dimitrios Savva), decrepit_wallpaper (Rob Tuytel).
+
+Шрифт интерфейса: Liberation Sans (Red Hat, Google)
+  https://github.com/liberationfonts/liberation-fonts
+  Лицензия SIL Open Font License 1.1: https://openfontlicense.org
+
+Звук. Записи с указанием автора (обрезаны, отфильтрованы, изменена высота тона):
+  Шаги по траве и асфальту — «Footsteps on different surfaces», avas_ter
+    https://opengameart.org/content/footsteps-on-different-surfaces
+    CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  Падение — «Super Foley Pack», dklon
+    https://opengameart.org/content/super-foley-pack
+    CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  Мотор патрульной машины — «Engines - Startup, Idle & Rev», IkBenAnders
+    https://opengameart.org/content/engines-startup-idle-rev
+    CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ — изменённые записи мотора распространяются на тех же условиях
+  Шаги по крыльцу — «Walking in and out through wooden stairs», gallaecio
+    https://opengameart.org/content/walking-in-and-out-through-wooden-stairs
+    CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ — изменённые записи шагов распространяются на тех же условиях
+  Филин — «Bubo virginianus - Great Horned Owl XC428421», Jonathon Jongsma
+    https://commons.wikimedia.org/wiki/File:Bubo_virginianus_-_Great_Horned_Owl_XC428421.mp3
+    CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ — изменённая запись распространяется на тех же условиях
+  Птицы на рассвете — «Home Dawn Chorus 2020-04-28 0600», Robert EA Harvey
+    https://commons.wikimedia.org/wiki/File:Home_Dawn_Chorus_2020-04-28_0600.mp3
+    CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ — изменённая запись распространяется на тех же условиях
+  Гудок поезда — «Sound of American Train Horn Nathan Airchime K5LA», WeenyBeany
+    https://commons.wikimedia.org/wiki/File:Sound_of_American_Train_Horn_Nathan_Airchime_K5LA.ogg
+    CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Поливалка — «Broken Water Sprinkler (Antti Luode)», Antti Luode
+    https://commons.wikimedia.org/wiki/File:Broken_Water_Sprinkler_(Antti_Luode).mp3
+    CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  Икота — «Hiccupsound», SergeantBolt (English Wikipedia)
+    https://commons.wikimedia.org/wiki/File:Hiccupsound.ogg
+    CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ — изменённая запись распространяется на тех же условиях
+  Икота — «Hiccupsound02», Valeriefarias
+    https://commons.wikimedia.org/wiki/File:Hiccupsound02.ogg
+    CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ — изменённая запись распространяется на тех же условиях
+
+Звук. Записи CC0 1.0 с OpenGameArt.org (https://opengameart.org):
+  Snabisch («High traffic road sounds»), rubberduck («100 CC0 SFX», «100 CC0 metal and wood SFX»),
+  Raassh («Fantozzi's Footsteps»), HaelDB («Clang sounds»), qubodup («Door Open, Door Close Set», «Dog sounds»),
+  Brandon Morris («Dog barking mono»), rubberduck («40 CC0 water / splash / slime SFX»).
+Сверчки, гул кондиционера, дверной звонок, сирены, тоны телефона, шорох шторы, «музыка ветра»,
+сердцебиение, бормотание телевизора, шелест листвы, гудение фонаря, капли и весь музыкальный фон синтезированы.
+
+Голоса: синтез речи Piper (https://github.com/rhasspy/piper), голоса из набора rhasspy/piper-voices:
+en_US-amy-medium, en_US-hfc_female-medium, en_US-ryan-medium, en_US-hfc_male-medium, en_US-bryce-medium,
+en_US-norman-medium, ru_RU-irina-medium, ru_RU-dmitri-medium, ru_RU-denis-medium, ru_RU-ruslan-medium
+  https://huggingface.co/rhasspy/piper-voices
+
+Движок: Unity 6.
+
+------------------------------------------------------------------------
+Microsoft Rocketbox — текст лицензии
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

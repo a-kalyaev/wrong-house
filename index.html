@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wrong House</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Wrong House — ночь, чужой пригород, шесть одинаковых домов. Один из них твой. Вспомни какой.">
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #b9b4a6; font: 14px/1.5 "Helvetica Neue", Arial, sans-serif; }
+    #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #000; }
+    /* кадр игры 16:9, вписан в окно целиком */
+    #unity-canvas { display: block; width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); background: #000; outline: none; }
+    #cover { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #000; transition: opacity .8s; }
+    #cover.gone { opacity: 0; pointer-events: none; }
+    h1 { margin: 0 0 28px .42em; font-weight: 400; font-size: 22px; letter-spacing: .42em; color: #d8d2c2; }
+    #bar { width: 220px; height: 1px; background: #2a2926; }
+    #fill { width: 0; height: 1px; background: #c9bd96; transition: width .2s; }
+    #hint { margin-top: 26px; font-size: 12px; color: #6f6c63; text-align: center; }
+    #msg { margin-top: 18px; max-width: 520px; font-size: 13px; color: #c4534a; text-align: center; }
+    #fs { position: fixed; right: 10px; bottom: 8px; padding: 4px 8px; border: 1px solid #3a3833; background: rgba(0, 0, 0, .5); color: #8d897d; font: 11px/1.4 "Helvetica Neue", Arial, sans-serif; cursor: pointer; opacity: .35; }
+    #fs:hover { opacity: 1; }
+    :fullscreen #fs { display: none; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+  </div>
+  <div id="cover">
+    <h1>UNDER ONE ROOF</h1>
+    <div id="bar"><div id="fill"></div></div>
+    <div id="hint">WASD — идти · Shift — красться · C — присесть · E — взять, открыть · L — язык</div>
+    <div id="msg"></div>
+  </div>
+  <button id="fs" type="button">на весь экран</button>
+  <script>
+    var canvas = document.getElementById("unity-canvas");
+    var cover = document.getElementById("cover");
+    var fill = document.getElementById("fill");
+    var msg = document.getElementById("msg");
+
+    canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    document.getElementById("fs").addEventListener("click", function () {
+      var root = document.documentElement;
+      if (root.requestFullscreen) root.requestFullscreen();
+      canvas.focus();
+    });
+    if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) msg.textContent = "Игра рассчитана на компьютер с мышью и клавиатурой.";
+
+    var buildUrl = "Build";
+    var config = {
+      arguments: [],
+      dataUrl: buildUrl + "/wrong-house.data.unityweb",
+      frameworkUrl: buildUrl + "/wrong-house.framework.js.unityweb",
+      codeUrl: buildUrl + "/wrong-house.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "DefaultCompany",
+      productName: "Wrong House",
+      productVersion: "0.1.0",
+      // на экранах с высокой плотностью не рендерим больше полутора пикселей на точку: размытие и зерно тяжёлые
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
+      // отказ браузера захватить курсор (вкладка не в фокусе, Esc нажали слишком быстро) — не поломка: играем дальше, без окна с ошибкой
+      errorHandler: function (message) {
+        return /pointer lock|exited the lock|WrongDocumentError/i.test(String(message));
+      },
+      showBanner: function (text, type) {
+        if (type === "error") msg.textContent = text;
+        else console.warn(text);
+      }
+    };
+
+    var script = document.createElement("script");
+    script.src = buildUrl + "/wrong-house.loader.js";
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (progress) {
+        fill.style.width = Math.round(progress * 100) + "%";
+      }).then(function (instance) {
+        window.unityInstance = instance;
+        window.unityReady = true;
+        cover.classList.add("gone");
+        canvas.focus();
+      }).catch(function (error) {
+        msg.textContent = "Не удалось запустить игру: " + error;
+      });
+    };
+    script.onerror = function () { msg.textContent = "Не удалось загрузить файлы игры."; };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>
